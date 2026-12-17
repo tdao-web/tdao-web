@@ -1,7 +1,7 @@
 ### Hi there, I'm Tommy 👋
 **ECE Student @ UT Austin** | Computer Architecture • Embedded Systems 
 
-I'm interested in th bridge between hardware and software and hardware description languages (HDL).
+I'm interested in bridging software and hardware whether its writing low-level C on microcontrollers to designing custom digital logic in SystemVerilog.
 
 ---
 
